@@ -1,5 +1,10 @@
 # Go Curriculum — Beginner to Advanced
 
+![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-72-brightgreen)
+![Dependencies](https://img.shields.io/badge/dependencies-0-blue)
+![Phases](https://img.shields.io/badge/phases-8-8A2BE2)
+
 A self-checking Go course. Every concept has exercises; every exercise has tests.
 You are done with a phase when `go test ./phaseN...` is green.
 
